@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A8A,100:2563EB&height=240&section=header&text=Shivam%20Mishra&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Founder%20of%20Builtify%20%C2%B7%20Product%20Builder&descSize=18&descAlignY=58&animation=fadeIn" alt="Shivam Mishra — Full-Stack Developer, Founder of Builtify, and Product Builder" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B0000,50:8B0000,100:8B0000&height=240&section=header&text=Shivam%20Kr.%20Mishra&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Founder%20of%20Builtify%20%C2%B7%20Product%20Builder&descSize=18&descAlignY=58&animation=fadeIn" alt="Shivam Kr. Mishra — Full-Stack Developer, Founder of Builtify, and Product Builder" width="100%" />
 </p>
 
 <h3 align="center">I build digital products that turn ideas into businesses.</h3>
@@ -16,8 +16,7 @@
   <a href="https://github.com/imshivammishra"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub — imshivammishra" /></a>
   <a href="https://www.linkedin.com/in/imshivammishra/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Shivam Mishra" /></a>
   <a href="https://shivammishra.me"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge" alt="Personal website — shivammishra.me" /></a>
-  <a href="https://www.youtube.com/@heyshivammishra"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube — Hey Shivam Mishra" /></a>
-  <a href="https://builtify.tech"><img src="https://img.shields.io/badge/Builtify-1D4ED8?style=for-the-badge" alt="Builtify — Build Better. Grow Smarter." /></a>
+  <a href="https://builtify.tech"><img src="https://img.shields.io/badge/Builtify-8B0000?style=for-the-badge" alt="Builtify — Build Better. Grow Smarter." /></a>
 </p>
 
 ---
@@ -56,6 +55,8 @@ Design, development, and digital execution in one place — so the website, the 
 
 ## Technical Stack
 
+The tools I reach for when turning an idea into a product.
+
 **Languages**<br>
 <img src="https://img.shields.io/badge/JavaScript-1E293B?style=flat-square&logo=javascript&logoColor=60A5FA" alt="JavaScript" />
 <img src="https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=60A5FA" alt="TypeScript" />
@@ -92,7 +93,9 @@ Design, development, and digital execution in one place — so the website, the 
 <img src="https://img.shields.io/badge/Vercel-1E293B?style=flat-square&logo=vercel&logoColor=60A5FA" alt="Vercel" />
 <img src="https://img.shields.io/badge/GitHub%20Actions-1E293B?style=flat-square&logo=githubactions&logoColor=60A5FA" alt="GitHub Actions" />
 
-## Featured Projects
+## Featured Work
+
+The brand I'm building and leading.
 
 ### Builtify
 **Founder · Digital Solutions Brand** · [builtify.tech ↗](https://builtify.tech)
@@ -105,22 +108,6 @@ Builtify is the digital solutions brand I founded to help businesses turn their 
 
 [Explore Builtify ↗](https://builtify.tech)
 
-### Venue On My Plate
-**Venue Discovery &amp; Booking Platform** · [venueonmyplate.com ↗](https://venueonmyplate.com)
-
-A venue discovery and booking platform focused on making it easier to find the right space and move from browsing to booking without friction.
-
-`Venue Discovery` `Booking` `Web Platform` `Product Design`
-
-[Visit Venue On My Plate ↗](https://venueonmyplate.com)
-
-### Sip n Pause
-**Premium Tea E-commerce** · Full-Stack Web Developer Intern
-
-Contributed to the storefront of a premium tea brand as a Full-Stack Web Developer Intern, customizing the Shopify Dawn theme and developing with Liquid. The work focused on a refined, brand-led shopping experience.
-
-`Shopify` `Shopify Dawn` `Liquid` `Theme Customization` `E-commerce`
-
 <p align="center"><sub>More experiments and public repositories live on <a href="https://github.com/imshivammishra?tab=repositories">GitHub</a>.</sub></p>
 
 ## Professional Experience
@@ -132,14 +119,9 @@ Contributed to the storefront of a premium tea brand as a Full-Stack Web Develop
 - Own projects from discovery and design through development, deployment, and iteration.
 - Build with a modern JavaScript stack, with an emphasis on performance, maintainability, and interface quality.
 
-### Full-Stack Web Developer Intern — Sip n Pause
-*Premium tea e-commerce*
-
-- Customized the Shopify Dawn theme to align the storefront with a premium tea brand.
-- Developed and refined theme components using Shopify Liquid.
-- Worked across layout, styling, and storefront behavior to improve the end-to-end shopping experience.
-
 ## GitHub Statistics
+
+A live snapshot of the work behind the profile.
 
 <p align="center">
   <picture>
@@ -154,8 +136,8 @@ Contributed to the storefront of a premium tea brand as a Full-Stack Web Develop
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=imshivammishra&hide_border=true&background=00000000&ring=60A5FA&fire=93C5FD&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&stroke=00000000" />
-    <img width="70%" src="https://streak-stats.demolab.com?user=imshivammishra&hide_border=true&background=00000000&ring=1D4ED8&fire=2563EB&currStreakLabel=1D4ED8&sideLabels=475569&dates=64748B&currStreakNum=0F172A&sideNums=0F172A&stroke=00000000" alt="Shivam Mishra's GitHub contribution streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=imshivammishra&hide_border=true&background=0D1117&ring=60A5FA&fire=93C5FD&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&stroke=00000000" />
+    <img width="70%" src="https://streak-stats.demolab.com?user=imshivammishra&hide_border=true&background=FFFFFF&ring=1D4ED8&fire=2563EB&currStreakLabel=1D4ED8&sideLabels=475569&dates=64748B&currStreakNum=0F172A&sideNums=0F172A&stroke=00000000" alt="Shivam Mishra's GitHub contribution streak" />
   </picture>
 </p>
 
@@ -190,7 +172,6 @@ I'm always interested in ambitious ideas, thoughtful collaborations, and problem
 - **Website** — [shivammishra.me](https://shivammishra.me)
 - **LinkedIn** — [linkedin.com/in/imshivammishra](https://www.linkedin.com/in/imshivammishra/)
 - **GitHub** — [github.com/imshivammishra](https://github.com/imshivammishra)
-- **YouTube** — [youtube.com/@heyshivammishra](https://www.youtube.com/@heyshivammishra)
 - **Builtify** — [builtify.tech](https://builtify.tech)
 
 ---
