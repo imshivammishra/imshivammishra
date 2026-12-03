@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B0000,50:8B0000,100:8B0000&height=240&section=header&text=Shivam%20Kr.%20Mishra&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Founder%20of%20Builtify%20%C2%B7%20Product%20Builder&descSize=18&descAlignY=58&animation=fadeIn" alt="Shivam Kr. Mishra — Full-Stack Developer, Founder of Builtify, and Product Builder" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=egg&color=0:6B0000,50:8B0000,100:8B0000&height=240&section=header&text=Shivam%20Kr.%20Mishra&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Founder%20of%20Builtify%20%C2%B7%20Product%20Builder&descSize=18&descAlignY=58&animation=fadeIn" alt="Shivam Kr. Mishra — Full-Stack Developer, Founder of Builtify, and Product Builder" width="100%" />
 </p>
 
 <h3 align="center">I build digital products that turn ideas into businesses.</h3>
