@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://github.com/imshivammishra"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub — imshivammishra" /></a>
   <a href="https://www.linkedin.com/in/imshivammishra/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Shivam Mishra" /></a>
-  <a href="https://shivammishra.me"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge" alt="Personal website — shivammishra.me" /></a>
+  <a href="https://theshivam.space"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge" alt="Personal website — theshivam.space" /></a>
   <a href="https://builtify.tech"><img src="https://img.shields.io/badge/Builtify-8B0000?style=for-the-badge" alt="Builtify — Build Better. Grow Smarter." /></a>
 </p>
 
@@ -169,7 +169,7 @@ I'm also a firm believer in learning by shipping. The fastest way to understand 
 
 I'm always interested in ambitious ideas, thoughtful collaborations, and problems worth solving. If you're building something that deserves a better digital home, the best place to start is LinkedIn or my website.
 
-- **Website** — [shivammishra.me](https://shivammishra.me)
+- **Website** — [theshivam.space](https://theshivam.space)
 - **LinkedIn** — [linkedin.com/in/imshivammishra](https://www.linkedin.com/in/imshivammishra/)
 - **GitHub** — [github.com/imshivammishra](https://github.com/imshivammishra)
 - **Builtify** — [builtify.tech](https://builtify.tech)
